@@ -1,9 +1,24 @@
-# Club Deportivo Rojica Volley — Propuesta de software de gestión
+# Club Deportivo Rojica Volley — Gestión integral
 
-Propuesta inicial de una aplicación web para la gestión integral del club:
-matrícula, mensualidades, asistencias, grupos por categoría y cobro automático por WhatsApp.
+Aplicación web para la gestión del club de voleibol: base de datos, matrícula, mensualidades, asistencias, grupos por categoría y cobro automático por WhatsApp.
 
-- Ver la propuesta visual en `index.html`.
-- Preguntas para el cliente en `QUESTIONS.md`.
+## Estructura
+- `docs/` — visión, fases, modelo de datos, roles/RLS, integraciones.
+- `apps/web/` — aplicación Next.js (App Router) + Supabase.
+- `packages/db/` — migraciones SQL de Supabase.
+- `index.html`, `demo.html` — propuesta y demo visual (marketing).
 
-Diseño basado en el sistema "Mi Piel" (plantilla `landing-software`).
+## Fases
+Ver `docs/01-fases.md`. Fase actual: **Fase 1 — Cimientos**.
+
+## Desarrollo local (app)
+```bash
+cd apps/web
+cp .env.example .env.local
+npm install
+npm run dev
+```
+
+## Marketing / propuesta
+- Landing: https://club-deportivo-rojica-volley.vercel.app
+- Demo: https://club-deportivo-rojica-volley.vercel.app/demo.html
