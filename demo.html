@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es" data-tema="pliegue">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demo — Club Deportivo Rojica Volley</title>
+<link rel="icon" href="./piel/marca.svg">
+<meta name="description" content="Demo interactiva de la aplicación de gestión para el Club Deportivo Rojica Volley.">
+<link rel="stylesheet" href="./piel/piel.css">
+<style>
+.demo-banner{background:var(--superficie);border:1.5px dashed var(--acento);border-radius:var(--r-m);padding:var(--e3);display:grid;gap:4px;margin-bottom:var(--e3)}
+.demo-banner b{color:var(--acento)}
+.kpi{display:grid;gap:2px}
+.kpi strong{font-size:1.6rem}
+.seccion-demo{scroll-margin-top:var(--e4)}
+.volver{display:inline-flex;align-items:center;gap:6px;margin-bottom:var(--e3)}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="lateral">
+<a class="logo" href="./index.html">Rojica Volley</a>
+<a href="#resumen" aria-current="page"><i data-icono="inicio"></i> Resumen</a>
+<a href="#jugadores"><i data-icono="usuario"></i> Jugadores</a>
+<a href="#asistencias"><i data-icono="calendario"></i> Asistencias</a>
+<a href="#cobros"><i data-icono="bolsa"></i> Cobros</a>
+<a href="#reportes"><i data-icono="grafica"></i> Reportes</a>
+<a href="#config"><i data-icono="ajustes"></i> Configuración</a>
+<a href="./index.html" class="volver"><i data-icono="flecha"></i> Volver a la propuesta</a>
+</aside>
+<main class="principal">
+<div class="fila entre">
+<div><h1>Demo de la aplicación</h1><span class="suave pequeno">Datos de ejemplo · Club Deportivo Rojica Volley</span></div>
+<div class="fila"><button class="boton secundario solo-icono" data-modo aria-label="Cambiar modo claro u oscuro"><i data-icono="sol"></i></button><button class="boton" data-abrir="nuevo-jugador"><i data-icono="mas"></i> Nuevo jugador</button></div>
+</div>
+
+<div class="demo-banner">
+<b>Demo con datos de ejemplo</b>
+<span class="suave">Esta pantalla muestra cómo se vería la aplicación en uso. Los datos son ficticios y se reemplazan por los reales del club en la implementación.</span>
+</div>
+
+<section id="resumen" class="seccion-demo">
+<div class="rejilla">
+<div class="tarjeta dato kpi"><span class="suave">Jugadores activos</span><strong>58</strong><span class="pequeno suave">+4 este mes</span></div>
+<div class="tarjeta dato kpi"><span class="suave">Asistencia promedio</span><strong>86%</strong><span class="pequeno suave">Mes actual</span></div>
+<div class="tarjeta dato kpi"><span class="suave">Recaudo del mes</span><strong>$4.2M</strong><span class="pequeno suave">COP</span></div>
+<div class="tarjeta dato kpi"><span class="suave">Morosos</span><strong>7</strong><span class="pequeno suave">Pendientes</span></div>
+</div>
+<section class="tarjeta" style="margin-top:var(--e3)">
+<h3>Asistencia por día (semana actual)</h3>
+<div class="barras">
+<div><i style="--v:72" title="72%"></i>Lun<span class="pequeno">72%</span></div>
+<div><i style="--v:84" title="84%"></i>Mar<span class="pequeno">84%</span></div>
+<div><i style="--v:90" title="90%"></i>Mié<span class="pequeno">90%</span></div>
+<div><i style="--v:78" title="78%"></i>Jue<span class="pequeno">78%</span></div>
+<div><i style="--v:95" title="95%"></i>Vie<span class="pequeno">95%</span></div>
+<div><i style="--v:60" title="60%"></i>Sáb<span class="pequeno">60%</span></div>
+</div>
+</section>
+<section class="tarjeta" style="margin-top:var(--e3)">
+<h3>Últimos pagos registrados</h3>
+<div class="tabla-caja"><table>
+<thead><tr><th>Jugador</th><th>Categoría</th><th>Concepto</th><th>Monto</th><th>Estado</th></tr></thead>
+<tbody>
+<tr><td>Valentina R.</td><td>U14</td><td>Mensualidad mayo</td><td>$120.000</td><td><span class="etiqueta exito">Pagado</span></td></tr>
+<tr><td>Santiago M.</td><td>U16</td><td>Mensualidad mayo</td><td>$120.000</td><td><span class="etiqueta exito">Pagado</span></td></tr>
+<tr><td>Mariana G.</td><td>U12</td><td>Mensualidad mayo</td><td>$100.000</td><td><span class="etiqueta aviso">Pendiente</span></td></tr>
+<tr><td>Andrés P.</td><td>U18</td><td>Mensualidad mayo</td><td>$130.000</td><td><span class="etiqueta error">Vencido</span></td></tr>
+<tr><td>Lucía F.</td><td>Mini</td><td>Matrícula 2026</td><td>$180.000</td><td><span class="etiqueta exito">Pagado</span></td></tr>
+</tbody></table></div>
+</section>
+</section>
+
+<section id="jugadores" class="seccion-demo" style="margin-top:var(--e4)">
+<h2>Jugadores</h2>
+<section class="tarjeta pila">
+<div class="rejilla"><label class="campo">Buscar<input class="control" type="search" data-filtra="#tjug" placeholder="Nombre o categoría"></label><label class="campo">Categoría<select class="control" data-filtra="#tjug"><option value="">Todas</option><option>Mini</option><option>U12</option><option>U14</option><option>U16</option><option>U18</option><option>Adultos</option></select></label></div>
+<div class="tabla-caja" id="tjug"><table><thead><tr><th>Jugador</th><th>Categoría</th><th>Grupo</th><th>Tutor</th><th>Estado</th></tr></thead>
+<tbody>
+<tr data-item><td>Valentina R.</td><td>U14</td><td>U14-A</td><td>Carolina R.</td><td><span class="etiqueta exito">Activo</span></td></tr>
+<tr data-item><td>Santiago M.</td><td>U16</td><td>U16-B</td><td>Jorge M.</td><td><span class="etiqueta exito">Activo</span></td></tr>
+<tr data-item><td>Mariana G.</td><td>U12</td><td>U12-A</td><td>Laura G.</td><td><span class="etiqueta exito">Activo</span></td></tr>
+<tr data-item><td>Andrés P.</td><td>U18</td><td>U18-A</td><td>Patricia P.</td><td><span class="etiqueta aviso">En mora</span></td></tr>
+<tr data-item><td>Lucía F.</td><td>Mini</td><td>Mini-A</td><td>Fernando F.</td><td><span class="etiqueta exito">Activo</span></td></tr>
+<tr data-item><td>Tomás L.</td><td>Adultos</td><td>Adultos-A</td><td>—</td><td><span class="etiqueta exito">Activo</span></td></tr>
+</tbody></table></div>
+<div class="vacio" data-vacio="#tjug" hidden><h3>Sin resultados</h3><p class="suave">Prueba con otro nombre o cambia la categoría.</p></div>
+</section>
+</section>
+
+<section id="asistencias" class="seccion-demo" style="margin-top:var(--e4)">
+<h2>Asistencias · Sesión del 30/11/2026</h2>
+<section class="tarjeta pila">
+<div class="fila entre"><div><h3>Grupo U14-A · Entrenamiento</h3><span class="suave pequeno">Entrenador: Carlos R. · 18:00–19:30</span></div><button class="boton" data-abrir="guardar-asistencia"><i data-icono="check"></i> Guardar asistencia</button></div>
+<div class="tabla-caja"><table><thead><tr><th>Jugador</th><th>Estado</th><th>Observación</th></tr></thead>
+<tbody>
+<tr><td>Valentina R.</td><td><span class="etiqueta exito">Presente</span></td><td>—</td></tr>
+<tr><td>Mariana G.</td><td><span class="etiqueta exito">Presente</span></td><td>Buen saque</td></tr>
+<tr><td>Sofía T.</td><td><span class="etiqueta error">Ausente</span></td><td>Sin justificar</td></tr>
+<tr><td>Camila D.</td><td><span class="etiqueta aviso">Justificado</span></td><td>Cita médica</td></tr>
+<tr><td>Luciana P.</td><td><span class="etiqueta exito">Presente</span></td><td>—</td></tr>
+</tbody></table></div>
+<p class="suave pequeno">Asistencia del grupo: 4 de 5 (80%). Alerta: jugadoras con menos del 70% en el mes.</p>
+</section>
+</section>
+
+<section id="cobros" class="seccion-demo" style="margin-top:var(--e4)">
+<h2>Cobros</h2>
+<section class="tarjeta pila">
+<div class="fila entre"><h3>Facturación mayo 2026</h3><button class="boton secundario" data-abrir="nuevo-cobro"><i data-icono="mas"></i> Registrar pago</button></div>
+<div class="tabla-caja"><table><thead><tr><th>Jugador</th><th>Categoría</th><th>Concepto</th><th>Monto</th><th>Vencimiento</th><th>Estado</th></tr></thead>
+<tbody>
+<tr><td>Valentina R.</td><td>U14</td><td>Mensualidad</td><td>$120.000</td><td>05/05</td><td><span class="etiqueta exito">Pagado</span></td></tr>
+<tr><td>Santiago M.</td><td>U16</td><td>Mensualidad</td><td>$120.000</td><td>05/05</td><td><span class="etiqueta exito">Pagado</span></td></tr>
+<tr><td>Mariana G.</td><td>U12</td><td>Mensualidad</td><td>$100.000</td><td>05/05</td><td><span class="etiqueta aviso">Pendiente</span></td></tr>
+<tr><td>Andrés P.</td><td>U18</td><td>Mensualidad</td><td>$130.000</td><td>05/05</td><td><span class="etiqueta error">Vencido</span></td></tr>
+<tr><td>Lucía F.</td><td>Mini</td><td>Matrícula</td><td>$180.000</td><td>—</td><td><span class="etiqueta exito">Pagado</span></td></tr>
+</tbody></table></div>
+<p class="suave pequeno">Cobro automático: 32 jugadores con tarjeta registrada. Notificación WhatsApp enviada 3 días antes del cobro.</p>
+</section>
+</section>
+
+<section id="reportes" class="seccion-demo" style="margin-top:var(--e4)">
+<h2>Reportes</h2>
+<div class="rejilla">
+<section class="tarjeta"><h3>Recaudo por categoría</h3><div class="barras">
+<div><i style="--v:90"></i>U12<span class="pequeno">$1.2M</span></div>
+<div><i style="--v:75"></i>U14<span class="pequeno">$980K</span></div>
+<div><i style="--v:82"></i>U16<span class="pequeno">$1.05M</span></div>
+<div><i style="--v:60"></i>U18<span class="pequeno">$720K</span></div>
+<div><i style="--v:40"></i>Mini<span class="pequeno">$480K</span></div>
+</div></section>
+<section class="tarjeta"><h3>Asistencia por categoría</h3><div class="barras">
+<div><i style="--v:88"></i>U12<span class="pequeno">88%</span></div>
+<div><i style="--v:86"></i>U14<span class="pequeno">86%</span></div>
+<div><i style="--v:80"></i>U16<span class="pequeno">80%</span></div>
+<div><i style="--v:75"></i>U18<span class="pequeno">75%</span></div>
+<div><i style="--v:92"></i>Mini<span class="pequeno">92%</span></div>
+</div></section>
+</div>
+</section>
+
+<section id="config" class="seccion-demo" style="margin-top:var(--e4)">
+<h2>Configuración</h2>
+<section class="tarjeta pila">
+<label class="campo">Nombre del club<input class="control" value="Club Deportivo Rojica Volley"></label>
+<label class="campo">WhatsApp Business<input class="control" value="+57 300 000 0000"></label>
+<label class="campo">Pasarela de pago<select class="control"><option>Wompi</option><option>PayU</option></select></label>
+<div class="fila"><button class="boton" data-demo="Configuración guardada (demostración)">Guardar cambios</button><button class="boton secundario" type="button">Cancelar</button></div>
+</section>
+</section>
+
+</main></div>
+
+<dialog id="nuevo-jugador"><form method="post" data-demo="Jugador registrado (demostración)" class="pila"><h3>Nuevo jugador</h3>
+<label class="campo">Nombre<input class="control" name="nombre" required></label>
+<label class="campo">Categoría<select class="control" name="categoria"><option>U12</option><option>U14</option><option>U16</option><option>U18</option><option>Mini</option><option>Adultos</option></select></label>
+<label class="campo">Tutor<input class="control" name="tutor"></label>
+<div class="fila"><button class="boton" type="submit">Registrar</button><button class="boton secundario" type="button" data-cerrar>Cancelar</button></div></form></dialog>
+
+<dialog id="guardar-asistencia"><form method="post" data-demo="Asistencia guardada (demostración)" class="pila"><h3>Guardar asistencia</h3><p class="suave">Se registrará la asistencia de todos los jugadores del grupo U14-A.</p><div class="fila"><button class="boton" type="submit">Guardar</button><button class="boton secundario" type="button" data-cerrar>Cancelar</button></div></form></dialog>
+
+<dialog id="nuevo-cobro"><form method="post" data-demo="Pago registrado (demostración)" class="pila"><h3>Registrar pago</h3>
+<label class="campo">Jugador<input class="control" name="jugador" required></label>
+<label class="campo">Monto<input class="control" type="number" name="monto" required></label>
+<label class="campo">Concepto<select class="control" name="concepto"><option>Mensualidad</option><option>Matrícula</option><option>Otro</option></select></label>
+<div class="fila"><button class="boton" type="submit">Registrar</button><button class="boton secundario" type="button" data-cerrar>Cancelar</button></div></form></dialog>
+
+<script src="./piel/piel.js"></script>
+</body>
+</html>
