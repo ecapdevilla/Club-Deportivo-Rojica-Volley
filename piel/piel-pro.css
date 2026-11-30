@@ -1,0 +1,22 @@
+/* PIEL PRO (opcional): cárgalo solo en las páginas que lo usen, después de piel.css */
+body{font-variant-numeric:tabular-nums}
+.foco{position:relative;isolation:isolate}
+.foco::before{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;background:radial-gradient(260px at var(--x,50%) var(--y,0%),color-mix(in srgb,var(--marca) 16%,transparent),transparent 70%);opacity:0;transition:opacity .25s}
+.foco:hover::before,.foco:focus-within::before{opacity:1}
+.codigo-otp{display:flex;gap:var(--e2);border:0;padding:0;margin:0} .codigo-otp input{width:100%;max-width:52px;min-width:0;height:56px;text-align:center;font-size:var(--t-xl);padding:0}
+.rango{width:100%;min-height:32px;accent-color:var(--marca)}
+.linea-tiempo{list-style:none;margin:0;padding:0 0 0 var(--e5);border-left:2px solid var(--linea);display:grid;gap:var(--e5)}
+.linea-tiempo li{position:relative} .linea-tiempo li::before{content:"";position:absolute;left:calc(-1 * var(--e5) - 6px);top:.45em;width:10px;height:10px;border-radius:50%;background:var(--marca)}
+.grafica-linea{width:100%;height:auto;aspect-ratio:3/1;overflow:visible} .grafica-linea polyline{fill:none;stroke:var(--marca);stroke-width:2.5;vector-effect:non-scaling-stroke;stroke-linejoin:round} .grafica-linea polygon{fill:var(--marca);opacity:.1}
+.dona{width:160px;aspect-ratio:1;border-radius:50%;background:conic-gradient(var(--marca) calc(var(--v)*1%),var(--superficie-2) 0);display:grid;place-items:center}
+.dona::after{content:attr(data-texto);display:grid;place-items:center;width:72%;aspect-ratio:1;border-radius:50%;background:var(--superficie);font-weight:800;font-size:var(--t-xl)}
+.chat{display:grid;gap:var(--e3);max-height:360px;overflow-y:auto;align-content:start}
+.burbuja{max-width:85%;padding:var(--e3) var(--e4);border-radius:var(--r-m);background:var(--superficie-2);margin:0;overflow-wrap:anywhere} .burbuja.mia{justify-self:end;background:var(--marca);color:var(--sobre-marca)}
+.escribiendo::after{content:"...";animation:latido 1s steps(2) infinite}
+@keyframes latido{50%{opacity:.2}}
+@media(forced-colors:active){.dona{border:2px solid CanvasText}}
+
+.reordenar{list-style:none;padding:0;margin:0;display:grid;gap:var(--e2)}
+.reordenar li{display:flex;align-items:center;gap:var(--e3);padding:var(--e2) var(--e3);border:1px solid var(--linea);border-radius:var(--r-s);background:var(--superficie);cursor:grab}
+.reordenar li span{flex:1;min-width:0}
+.reordenar .boton{padding:0;width:36px;flex:none} @media(pointer:coarse){.reordenar .boton{width:44px}}

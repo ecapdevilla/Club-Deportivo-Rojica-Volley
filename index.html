@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es" data-tema="pliegue">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Club Deportivo Rojica Volley — Propuesta de software de gestión</title>
+<link rel="icon" href="./piel/marca.svg">
+<meta name="description" content="Propuesta de aplicación web para la gestión integral del Club Deportivo Rojica Volley: matrícula, mensualidades, asistencias, grupos y cobro automático.">
+<link rel="stylesheet" href="./piel/piel.css">
+<style>
+.hero h1{font-size:clamp(2.4rem,1.5rem + 3vw,4rem)}
+.hero .grande{max-width:42ch}
+.modulo{display:grid;gap:var(--e2)}
+.modulo .sello{width:48px;height:48px;border-radius:var(--r-m);display:grid;place-items:center;background:var(--superficie)}
+.fase{display:grid;grid-template-columns:auto 1fr;gap:var(--e3);align-items:start}
+.fase .numero{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--acento);color:#fff;font-weight:700}
+.categoria{display:grid;gap:4px;padding:var(--e3);border-radius:var(--r-m);background:var(--superficie);text-align:center}
+.categoria b{font-size:1.2rem}
+</style>
+</head>
+<body>
+<header class="barra"><div class="contenedor"><a class="logo" href="./index.html">Rojica Volley</a>
+<nav class="menu"><a href="#modulos">Módulos</a><a href="#categorias">Categorías</a><a href="#planes">Planes</a><a href="#fases">Fases</a><button class="boton mini" data-abrir="contacto">Solicitar demo</button></nav><button class="boton secundario solo-icono abrir-menu" aria-label="Abrir menú" aria-expanded="false"><i data-icono="menu"></i></button></div></header>
+<main>
+<section class="seccion contenedor dos hero">
+<div class="entrada">
+<span class="etiqueta">Propuesta de software</span>
+<h1>Gestiona tu club de voleibol sin perder tiempo en planillas</h1>
+<p class="grande suave">Una sola aplicación web para matrícula, mensualidades, asistencias, grupos por categoría y cobro automático por WhatsApp. Diseñada para clubes medianos (50–200 jugadores).</p>
+<div class="fila"><button class="boton" data-abrir="contacto">Solicitar demo <i data-icono="flecha"></i></button><a class="boton secundario" href="#modulos">Ver módulos</a></div>
+</div>
+<div class="bloque-marca">
+<h3>Club Deportivo Rojica Volley</h3>
+<p class="suave">Panel de administración · Vista entrenador · Portal de padres</p>
+<div class="huecos">
+<button class="hueco ocupado"><b>U12</b><span>12 jugadoras</span></button>
+<button class="hueco ocupado"><b>U14</b><span>18 jugadores</span></button>
+<button class="hueco ocupado"><b>U16</b><span>15 jugadoras</span></button>
+<button class="hueco"><b>U18</b><span>9 jugadores</span></button>
+<button class="hueco"><b>Adultos</b><span>6 jugadores</span></button>
+<button class="hueco"><b>Mini</b><span>8 niños</span></button>
+</div>
+</div>
+</section>
+
+<section id="modulos" class="seccion contenedor">
+<h2>Módulos de la aplicación</h2>
+<p class="suave grande">Cada módulo se entrega por fases para que el club empiece a usarlo cuanto antes.</p>
+<div class="rejilla">
+<article class="tarjeta modulo"><div class="sello"><i data-icono="usuario"></i></div><h3>Base de datos del club</h3><p class="suave">Jugadores, familias y tutores, categorías, grupos/equipos y entrenadores. Un tutor puede tener varios jugadores.</p></article>
+<article class="tarjeta modulo"><div class="sello"><i data-icono="calendario"></i></div><h3>Matrícula</h3><p class="suave">Formulario de inscripción, aprobación por el admin, carnet/ficha del jugador en PDF y documentos requeridos.</p></article>
+<article class="tarjeta modulo"><div class="sello"><i data-icono="reloj"></i></div><h3>Entrenamientos y asistencias</h3><p class="suave">Calendario por grupo, registro con un toque (presente/ausente/justificado), historial y alertas de baja asistencia.</p></article>
+<article class="tarjeta modulo"><div class="sello"><i data-icono="bolsa"></i></div><h3>Mensualidades y cobros</h3><p class="suave">Planes mensual/trimestral/semestral/anual, facturación automática el día 1, recibos PDF y descuentos.</p></article>
+<article class="tarjeta modulo"><div class="sello"><i data-icono="campana"></i></div><h3>Cobro automático</h3><p class="suave">Tokenización de tarjeta con pasarela colombiana (Wompi/PayU), cobro mensual automático y notificaciones por WhatsApp.</p></article>
+<article class="tarjeta modulo"><div class="sello"><i data-icono="grafica"></i></div><h3>Reportes</h3><p class="suave">Dashboard de recaudo, mora, asistencia promedio y exportación a Excel/PDF.</p></article>
+</div>
+</section>
+
+<section id="categorias" class="seccion contenedor">
+<h2>División por categorías y grupos</h2>
+<p class="suave grande">Organiza el club por edad y por grupos de entrenamiento (días, horarios y sede).</p>
+<div class="rejilla">
+<div class="categoria"><b>Mini-voley</b><span class="suave">6–9 años</span></div>
+<div class="categoria"><b>U12</b><span class="suave">10–12 años</span></div>
+<div class="categoria"><b>U14</b><span class="suave">13–14 años</span></div>
+<div class="categoria"><b>U16</b><span class="suave">15–16 años</span></div>
+<div class="categoria"><b>U18</b><span class="suave">17–18 años</span></div>
+<div class="categoria"><b>Adultos</b><span class="suave">+18 años</span></div>
+</div>
+<p class="suave" style="margin-top:var(--e3)">Cada categoría puede tener varios grupos (A, B, C) según días y horarios de entrenamiento. Los entrenadores se asignan a grupos y registran asistencia desde el celular.</p>
+</section>
+
+<section id="planes" class="seccion contenedor">
+<h2>Planes de la aplicación</h2>
+<div class="rejilla">
+<article class="tarjeta"><h3>Básico</h3><p class="precio">$0<span class="pequeno suave"> /mes*</span></p><ul class="lista"><li><i data-icono="check"></i><span>Base de jugadores y familias</span></li><li><i data-icono="check"></i><span>Categorías y grupos</span></li><li><i data-icono="check"></i><span>Asistencias</span></li><li><i data-icono="check"></i><span>Mensualidades manuales</span></li></ul><button class="boton secundario" data-abrir="contacto">Elegir Básico</button></article>
+<article class="tarjeta destacada"><h3>Pro</h3><p class="precio">$149.900<span class="pequeno suave"> /mes</span></p><ul class="lista"><li><i data-icono="check"></i><span>Todo lo del Básico</span></li><li><i data-icono="check"></i><span>Cobro automático (Wompi/PayU)</span></li><li><i data-icono="check"></i><span>Notificaciones WhatsApp</span></li><li><i data-icono="check"></i><span>Recibos PDF y reportes</span></li></ul><button class="boton" data-abrir="contacto">Elegir Pro</button></article>
+<article class="tarjeta"><h3>Club</h3><p class="precio">$299.900<span class="pequeno suave"> /mes</span></p><ul class="lista"><li><i data-icono="check"></i><span>Todo lo del Pro</span></li><li><i data-icono="check"></i><span>Varias sedes</span></li><li><i data-icono="check"></i><span>Portal por jugador</span></li><li><i data-icono="check"></i><span>Soporte prioritario</span></li></ul><button class="boton secundario" data-abrir="contacto">Elegir Club</button></article>
+</div>
+<p class="suave pequeno">* El plan Básico está pensado para la etapa inicial del club. Los precios son de referencia en COP y se ajustan según el tamaño real del club.</p>
+</section>
+
+<section id="fases" class="seccion contenedor">
+<h2>Fases de entrega</h2>
+<div class="pila">
+<div class="fase"><div class="numero">1</div><div><h3>Cimientos (semanas 1–4)</h3><p class="suave">Auth, roles, jugadores, familias, categorías, grupos y dashboard básico.</p></div></div>
+<div class="fase"><div class="numero">2</div><div><h3>Matrícula (semanas 5–6)</h3><p class="suave">Inscripción, aprobación y carnet del jugador.</p></div></div>
+<div class="fase"><div class="numero">3</div><div><h3>Asistencias (semanas 7–8)</h3><p class="suave">Calendario de entrenamientos y registro rápido.</p></div></div>
+<div class="fase"><div class="numero">4</div><div><h3>Cobros manuales (semanas 9–10)</h3><p class="suave">Facturación, recibos y registro de pagos en efectivo/transferencia.</p></div></div>
+<div class="fase"><div class="numero">5</div><div><h3>Cobro automático (semanas 11–13)</h3><p class="suave">Wompi/PayU, tokenización, cron mensual y notificaciones WhatsApp.</p></div></div>
+<div class="fase"><div class="numero">6</div><div><h3>Comunicación y reportes (semanas 14–15)</h3><p class="suave">Comunicados, calendario de eventos y reportes exportables.</p></div></div>
+<div class="fase"><div class="numero">7</div><div><h3>Pulido y lanzamiento (semana 16)</h3><p class="suave">QA, capacitación y despliegue.</p></div></div>
+</div>
+</section>
+
+<section id="dudas" class="seccion contenedor">
+<h2>Preguntas frecuentes</h2>
+<details class="pregunta"><summary>¿Los padres deben instalar una app?</summary><p>No. Todo funciona desde el navegador del celular. El portal de padres es responsive.</p></details>
+<details class="pregunta"><summary>¿Se puede registrar asistencia sin internet en la cancha?</summary><p>En la Fase 1 se registra con conexión. En fases posteriores se puede agregar modo offline para el entrenador.</p></details>
+<details class="pregunta"><summary>¿El cobro automático es obligatorio?</summary><p>No. El club puede usar solo cobros manuales y enviar recordatorios por WhatsApp con link de pago.</p></details>
+<details class="pregunta"><summary>¿Se migra la información actual del club?</summary><p>Sí. Se entrega una plantilla de importación para jugadores y familias desde Excel.</p></details>
+<details class="pregunta"><summary>¿Quién es dueño de los datos?</summary><p>El club. Los datos se almacenan en su propia base de datos con copias de seguridad automáticas.</p></details>
+</section>
+</main>
+<footer class="pie"><div class="contenedor fila entre"><span>Club Deportivo Rojica Volley — Propuesta de software de gestión.</span><a href="#modulos">Volver arriba</a></div></footer>
+<dialog id="contacto"><form method="post" data-demo="Solicitud enviada (demostración)" class="pila"><h3>Solicitar demo</h3>
+<label class="campo">Nombre<input class="control" name="nombre" required autocomplete="name"></label>
+<label class="campo">Correo<input class="control" type="email" name="correo" required autocomplete="email"></label>
+<label class="campo">Teléfono / WhatsApp<input class="control" type="tel" name="telefono" autocomplete="tel"></label>
+<label class="campo">Mensaje<textarea class="control" name="mensaje" rows="3"></textarea></label>
+<div class="fila"><button class="boton" type="submit">Enviar</button><button class="boton secundario" type="button" data-cerrar>Cancelar</button></div></form></dialog>
+<script src="./piel/piel.js"></script>
+</body>
+</html>

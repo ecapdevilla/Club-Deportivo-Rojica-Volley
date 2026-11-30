@@ -1,0 +1,5 @@
+/* Subconjunto latino. Licencia SIL OFL 1.1. Cada letra se descarga solo si la página la usa. */
+@font-face{font-family:"Piel Sans";src:url("fuentes/sans.woff") format("woff");font-weight:100 1000;font-display:swap}
+@font-face{font-family:"Piel Serif";src:url("fuentes/serif.woff") format("woff");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Piel Impacto";src:url("fuentes/impacto.woff") format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:"Pliegue Titulo";src:url("fuentes/pliegue.woff") format("woff");font-weight:500 700;font-display:swap}
